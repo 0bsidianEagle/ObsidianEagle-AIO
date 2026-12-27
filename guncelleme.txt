@@ -1,4 +1,6 @@
 [v1.0.0 - 27.12.2026]
-- İlk sürüm yayınlandı.
-- Karanlık tema arayüzü eklendi.
-- GitHub üzerinden otomatik güncelleme notu çekme aktif edildi.
+- Sürüm Değişikliği: İlk sürüm yayınlandı.
+- Arayüz Değişikliği: Karanlık tema eklendi.
+- Değişiklikler ve Güncelleme Notları:
+  * Otomatik Güncelleme/Değişiklik Notlarını Getirme Eklendi.
+  * Üyelik Sistemi Eklendi. (Şifre Sıfırlama Şuanlık Yok Dikkatli Yazın)
