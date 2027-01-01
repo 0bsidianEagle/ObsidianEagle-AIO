@@ -1,0 +1,11 @@
+{
+  "Name": "OE Temizlik Pro",
+  "Slug": "OE-Temizlik-Pro",
+  "Version": "1.2.0",
+  "DownloadUrl": "https://github.com/0bsidianEagle/ObsidianEagle-AIO/releases/download/v1.9.0.3/OE_Temizlik_Pro.exe",
+  "FileName": "OE_Temizlik_Pro.exe",
+  "ChangelogFile": "projeler/OE-Temizlik-Pro/guncelleme.txt",
+  "Sha256": "",
+  "Required": false,
+  "UpdatedAt": "2027-01-01"
+}
